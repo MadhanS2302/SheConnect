@@ -1,0 +1,8 @@
+The Entrepreneurs page showcases all registered women entrepreneurs.
+Each profile includes:
+- Name
+- Profile picture
+- Business name
+- Description
+- Website (if available)
+Investors can browse these profiles to connect for potential collaborations.

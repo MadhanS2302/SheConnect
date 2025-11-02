@@ -1,0 +1,6 @@
+The Login page is for existing users.
+Steps to log in:
+1. Go to the Login page.
+2. Enter your registered email and password.
+3. Click "Sign In" to access your profile and platform features.
+If you do not have an account yet, please visit the Register page first.

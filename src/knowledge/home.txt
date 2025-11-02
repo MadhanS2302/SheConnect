@@ -1,0 +1,10 @@
+Welcome to SheConnect!
+This is the homepage of our platform that empowers women entrepreneurs.
+From here, you can navigate to:
+- Entrepreneurs
+- Investors
+- Live Chat
+- AI Guide
+- About Us
+- Login
+- Register

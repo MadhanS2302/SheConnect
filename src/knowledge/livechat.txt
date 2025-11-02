@@ -1,0 +1,5 @@
+Live Chat allows entrepreneurs and investors to connect in real time.  
+- You can start a private conversation from a user’s profile.  
+- Conversations are stored in the "conversations" table with participants.  
+- Messages are stored in the "messages" table and update in real time.  
+- This helps entrepreneurs and investors collaborate and ask questions instantly.

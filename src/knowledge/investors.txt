@@ -1,0 +1,8 @@
+The Investor Portal lists profiles of registered investors.
+Each profile includes:
+- Name
+- Profession type
+- Company
+- Bio
+- LinkedIn link
+Entrepreneurs can use this section to discover and connect with the right investors for their businesses.

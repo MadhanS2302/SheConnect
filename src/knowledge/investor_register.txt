@@ -1,0 +1,7 @@
+To register as an investor:
+1. Go to the Register page.
+2. Select the "Investor" role.
+3. Enter your name, email, phone number, date of birth, and password.
+4. Provide additional details such as your profession type, company, bio, and LinkedIn profile.
+5. Complete email verification to activate your account.
+After registration, your profile will appear in the Investor Portal.
